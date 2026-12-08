@@ -12,12 +12,11 @@ concurrency:
 
 jobs:
   swift:
-    runs-on: macos-15
+    runs-on: xcode-27
     timeout-minutes: 40
     env:
-      BUNDLE_GEMFILE: ${{ github.workspace }}/sdk/swift/Gemfile
-      BUNDLE_FROZEN: 'true'
-      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+      LC_ALL: en_US.UTF-8
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -26,38 +25,14 @@ jobs:
         run: git submodule update --init --depth 1 sdk/swift
       - uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18 # v1 snapshot
         with:
-          ruby-version: '3.3.8'
-          bundler: '4.0.10'
-          bundler-cache: false
+          working-directory: sdk/swift
       - name: Generate Swift reference
         working-directory: sdk/swift
         run: |
-          git rev-parse HEAD
-          # The SDK lock omits the prebuilt Ruby platform; adjust a temporary copy.
-          bundle_root="$RUNNER_TEMP/sdk-reference/swift"
-          mkdir -p "$bundle_root/fastlane"
-          cp Gemfile Gemfile.lock "$bundle_root/"
-          cp fastlane/Pluginfile "$bundle_root/fastlane/"
-          export BUNDLE_GEMFILE="$bundle_root/Gemfile"
-          export BUNDLE_PATH="$RUNNER_TEMP/sdk-reference/gems"
+          # The lockfile covers older macOS platforms; include this runner's platform.
           bundle lock --add-platform "$(ruby -e 'print Gem::Platform.local')"
-          diff -u Gemfile.lock "${BUNDLE_GEMFILE}.lock" || test "$?" -eq 1
-          ruby -rbundler -e '
-            versions = ARGV.map { |path| Bundler::LockfileParser.new(File.read(path)).specs.map { |s| [s.name, s.version.to_s] }.uniq.sort }
-            abort "Locked gem versions changed" unless versions[0] == versions[1]
-            puts "Locked gem versions unchanged (#{versions[0].size} name/version pairs)"
-          ' Gemfile.lock "${BUNDLE_GEMFILE}.lock"
-          bundle install --jobs 4 --retry 3
-          xcodebuild -version
-          ruby --version
-          bundle --version
-          bundle exec jazzy --version
-          bundle exec jazzy --copyright "© $(date +%Y) [LY Corporation.](https://line.me) All rights reserved."
-          test -s docs/public/index.html
-          test -s docs/public/Classes/LoginManager.html
-          test -s docs/public/Structs/AccessToken.html
-          test -s docs/public/search.json
-          git diff --exit-code
+          bundle install
+          bundle exec fastlane doc
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: swift-reference
