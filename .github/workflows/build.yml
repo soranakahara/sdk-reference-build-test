@@ -53,8 +53,7 @@ jobs:
       - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
         with:
           distribution: temurin
-          # Adoptium's semver for OpenJDK 11.0.33.1+1.
-          java-version: '11.0.33+100000001'
+          java-version: '11'
       - name: Generate Android reference
         working-directory: sdk/android
         run: |
