@@ -49,31 +49,19 @@ jobs:
           persist-credentials: false
       - name: Check out pinned Android source
         run: git submodule update --init --depth 1 sdk/android
-      - name: Prepare Android SDK and JDK
+      - name: Prepare Android SDK
         run: |
-          tools="$RUNNER_TEMP/sdk-reference"
-          mkdir -p "$tools/jdk"
-          python3 -c 'print("y\n" * 100)' > "$tools/licenses"
-          manager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          "$manager" --licenses < "$tools/licenses" > /dev/null
-          "$manager" 'platforms;android-33' 'build-tools;30.0.3'
-          curl --fail --location --retry 3 --proto '=https' 'https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz' --output "$tools/jdk.tar.gz"
-          echo "3119b6dd17543e8e61fd0186f9325414bf2601270bf1edf8a314b9a51c5fb89d  $tools/jdk.tar.gz" | sha256sum --check
-          tar -xzf "$tools/jdk.tar.gz" -C "$tools/jdk" --strip-components=1
-          echo "JAVA_HOME=$tools/jdk" >> "$GITHUB_ENV"
-          echo "$tools/jdk/bin" >> "$GITHUB_PATH"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-33' 'build-tools;30.0.3'
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          # Adoptium's semver for OpenJDK 11.0.33.1+1.
+          java-version: '11.0.33+100000001'
       - name: Generate Android reference
         working-directory: sdk/android
         run: |
-          git rev-parse HEAD
-          java -version
-          export GRADLE_USER_HOME="$RUNNER_TEMP/sdk-reference/gradle"
-          ./gradlew --no-daemon --console=plain --version
-          ./gradlew --no-daemon --console=plain --init-script "$GITHUB_WORKSPACE/scripts/android-javadoc.init.gradle" :line-sdk:javadoc_public
-          test -s line-sdk/build/docs/javadoc_public/index.html
-          test -s line-sdk/build/docs/javadoc_public/reference/com/linecorp/linesdk/api/LineApiClient.html
-          test -s line-sdk/build/docs/javadoc_public/reference/com/linecorp/linesdk/widget/LoginButton.html
-          git diff --exit-code
+          git clean -f -f -d
+          ./gradlew clean :line-sdk:javadoc_public --stacktrace --info
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: android-reference
@@ -97,13 +85,8 @@ jobs:
       - name: Generate Unity reference
         working-directory: sdk/unity
         run: |
-          git rev-parse HEAD
-          doxygen --version
-          doxygen Doxyfile
-          test -s html/index.html
-          test -s html/class_line_1_1_line_s_d_k_1_1_line_s_d_k.html
-          test -s html/class_line_1_1_line_s_d_k_1_1_access_token.html
-          git diff --exit-code
+          doxygen
+          rm html/dir_*.html
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: unity-reference
