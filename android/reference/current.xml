@@ -1508,7 +1508,7 @@
 <package name="com.linecorp.linesdk.widget"
 >
 <class name="LoginButton"
- extends="androidx.appcompat.widget.AppCompatTextView"
+ extends="AppCompatTextView"
  abstract="false"
  static="false"
  final="false"
@@ -1653,6 +1653,19 @@
  visibility="public"
 >
 <parameter name="loginDelegate" type="com.linecorp.linesdk.LoginDelegate">
+</parameter>
+</method>
+<method name="setOnClickListener"
+ return="void"
+ abstract="false"
+ native="false"
+ synchronized="false"
+ static="false"
+ final="false"
+ deprecated="not deprecated"
+ visibility="public"
+>
+<parameter name="externalListener" type="OnClickListener">
 </parameter>
 </method>
 </class>
