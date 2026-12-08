@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>LineSDKError Enumeration Reference</title>
+    <link rel="stylesheet" type="text/css" href="../css/jazzy.css" />
+    <link rel="stylesheet" type="text/css" href="../css/highlight.css" />
+    <link rel="stylesheet" type="text/css" href="../css/custom.css" />
+    <meta charset="utf-8">
+    <script src="../js/jquery.min.js" defer></script>
+    <script src="../js/jazzy.js" defer></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-99780509-4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+
+      gtag('config', 'UA-99780509-4');
+    </script>
+    
+    <script src="../js/lunr.min.js" defer></script>
+    <script src="../js/typeahead.jquery.js" defer></script>
+    <script src="../js/jazzy.search.js" defer></script>
+  </head>
+  <body>
+
+    <a name="//apple_ref/swift/Enum/LineSDKError" class="dashAnchor"></a>
+
+    <a title="LineSDKError Enumeration Reference"></a>
+
+    <header class="header">
+      <div class="header-left">
+        <div>
+          <a class="header-link" href="https://developers.line.biz/en/reference/ios-sdk-swift/">
+            <span class="header-title">LINE SDK Docs</span>
+          </a>
+          
+        </div>
+        <nav class="GlobalHeaderNav">
+          <ul>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="/en/" target="_blank" data-navlink="docs_site" data-translate="translate_header_menu_docs_site">LINE Developers Site</a></li>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="https://github.com/line/line-sdk-ios-swift/releases" target="_blank">Releases</a></li>
+          </ul>
+        </nav>
+      </div>
+    
+      <p class="header-col--secondary">
+        <form role="search" action="../search.json">
+          <input type="text" placeholder="Title search" class="doc-search" data-typeahead>
+        </form>
+      </p>
+    
+        <p class="header-col header-col--secondary">
+          <a class="header-link" href="https://github.com/line/line-sdk-ios-swift">
+            <img class="header-icon" src="../img/gh.png"/>
+            View on GitHub
+          </a>
+        </p>
+    
+    </header>
+
+    <p class="breadcrumbs">
+      <a class="breadcrumb" href="../index.html">LineSDK Reference</a>
+      <img class="carat" src="../img/carat.png" />
+      LineSDKError Enumeration Reference
+    </p>
+
+    <div class="content-wrapper">
+      <nav class="navigation">
+        <ul class="nav-groups">
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Classes.html">Classes</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/AccessTokenStore.html">AccessTokenStore</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/JSONParsePipeline.html">JSONParsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton.html">LoginButton</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton/ButtonSize.html">– ButtonSize</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html">LoginManager</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/Parameters.html">– Parameters</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/BotPrompt.html">– BotPrompt</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC23WebAuthenticationMethodO">– WebAuthenticationMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/WebPageLanguage.html">– WebPageLanguage</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess.html">LoginProcess</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess/LoginRoute.html">– LoginRoute</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/Session.html">Session</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes.html#/s:7LineSDK11SessionTaskC">SessionTask</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Enums.html">Enumerations</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API.html">API</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API/Auth.html">– Auth</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthenticateMethod.html">AuthenticateMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthorizationStatus.html">AuthorizationStatus</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CallbackQueue.html">CallbackQueue</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ContentType.html">ContentType</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError.html">CryptoError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/AlgorithmsErrorReason.html">– AlgorithmsErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWTErrorReason.html">– JWTErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWKErrorReason.html">– JWKErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/HTTPMethod.html">HTTPMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError.html">LineSDKError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/RequestErrorReason.html">– RequestErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/ResponseErrorReason.html">– ResponseErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/AuthorizeErrorReason.html">– AuthorizeErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipeline.html">ResponsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipelineRedirectorAction.html">ResponsePipelineRedirectorAction</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResultUtil.html">ResultUtil</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Extensions.html">Extensions</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions.html#/AppKit">AppKit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification.html">Notification</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification/Name.html">– Name</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Protocols.html">Protocols</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/DefaultEnumCodable.html">DefaultEnumCodable</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/LoginButtonDelegate.html">LoginButtonDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/OpenChatCreatingControllerDelegate.html">OpenChatCreatingControllerDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/Request.html">Request</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/RequestAdapter.html">RequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineRedirector.html">ResponsePipelineRedirector</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineTerminator.html">ResponsePipelineTerminator</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Structs.html">Structures</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/APIError.html">APIError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessToken.html">AccessToken</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessTokenVerifyResult.html">AccessTokenVerifyResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AnyRequestAdapter.html">AnyRequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/Constant.html">Constant</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest.html">GetBotFriendshipStatusRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest/Response.html">– Response</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK21GetUserProfileRequestV">GetUserProfileRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetVerifyTokenRequest.html">GetVerifyTokenRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/HexColor.html">HexColor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT.html">JWT</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT/Payload.html">– Payload</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LineSDKNotificationKey.html">LineSDKNotificationKey</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginManagerOptions.html">LoginManagerOptions</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginPermission.html">LoginPermission</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginResult.html">LoginResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK4UnitV">Unit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/UserProfile.html">UserProfile</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Typealiases.html">Type Aliases</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Typealiases.html#/s:7LineSDK10Parametersa">Parameters</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <article class="main-content">
+
+        <section class="section">
+          <div class="section-content">
+            <h1>LineSDKError</h1>
+              <div class="declaration">
+                <div class="language">
+                  <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">LineSDKError</span> <span class="p">:</span> <span class="kt">Error</span></code></pre>
+<pre class="highlight swift"><code><span class="kd">extension</span> <span class="kt">LineSDKError</span><span class="p">:</span> <span class="kt">LocalizedError</span></code></pre>
+<pre class="highlight swift"><code><span class="kd">extension</span> <span class="kt">LineSDKError</span><span class="p">:</span> <span class="kt">CustomNSError</span></code></pre>
+
+                </div>
+              </div>
+            <p>Error types returned by the LINE SDK. It encompasses different types of errors that have their own
+associated reasons.</p>
+
+<p>You can switch over to each error to find out the reason of the error and its associated information. You can also
+access the <code>localizedDescription</code> property to get a human-readable text description. Access <code>errorCode</code>
+to get a fixed error code to identify the error type quickly. All <code>LineSDKError</code>s are under the
+&ldquo;LineSDKError&rdquo; error domain.</p>
+
+<ul>
+<li>requestFailed: An error occurred while constructing a request.</li>
+<li>responseFailed: An error occurred while handling a response.</li>
+<li>authorizeFailed: An error occurred while authorizing a user.</li>
+<li>generalError: An error occurred while performing another process in the LINE SDK.</li>
+<li>untypedError: An error not defined in the LINE SDK occurred.</li>
+</ul>
+
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-content">
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO18RequestErrorReasonO"></a>
+                    <a name="//apple_ref/swift/Enum/RequestErrorReason" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO18RequestErrorReasonO">RequestErrorReason</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The possible underlying reasons a <code>.requestFailed</code> error occurs.</p>
+
+<ul>
+<li>missingURL: The <code>URL</code> object is missing while encoding a request. Code 1001.</li>
+<li>lackOfAccessToken: The request requires an access token but it is unavailable. Code 1002.</li>
+<li>jsonEncodingFailed: The request requires a JSON body but the provided data cannot be encoded to
+                  valid JSON. Code 1003.</li>
+</ul>
+
+                        <a href="../Enums/LineSDKError/RequestErrorReason.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">RequestErrorReason</span> <span class="p">:</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO19ResponseErrorReasonO"></a>
+                    <a name="//apple_ref/swift/Enum/ResponseErrorReason" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO19ResponseErrorReasonO">ResponseErrorReason</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The possible underlying reasons a <code>.responseFailed</code> error occurs.</p>
+
+<ul>
+<li>URLSessionError: An error occurred in the underlying <code>URLSession</code> object. Code 2001.</li>
+<li>nonHTTPURLResponse: The response is not a valid <code>HTTPURLResponse</code> object. Code 2002.</li>
+<li>dataParsingFailed: The received data cannot be parsed to an instance of the target type. Code
+                 2003.</li>
+<li>invalidHTTPStatusAPIError: The received response contains an invalid HTTP status code. Code 2004.</li>
+</ul>
+
+                        <a href="../Enums/LineSDKError/ResponseErrorReason.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">ResponseErrorReason</span> <span class="p">:</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO20AuthorizeErrorReasonO"></a>
+                    <a name="//apple_ref/swift/Enum/AuthorizeErrorReason" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO20AuthorizeErrorReasonO">AuthorizeErrorReason</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The possible underlying reasons an <code>.authorizeFailed</code> error occurs.</p>
+
+<ul>
+<li>exhaustedLoginFlow: There is no other login method left. The login process cannot be completed.
+                  Code 3001.</li>
+<li>malformedHierarchy: The view hierarchy or view controller hierarchy is malformed and the LINE
+                  SDK cannot show its login view controller. Code 3002.</li>
+<li>userCancelled: The user cancelled or interrupted the login process. Code 3003.</li>
+<li>forceStopped: The <code>stop</code> method is called during the login process. Code 3004.</li>
+<li>callbackURLSchemeNotMatching: The received <code>URL</code> object while opening the app does not match the
+                            defined URL scheme. Code 3005.</li>
+<li>invalidSourceApplication: The source application is invalid and cannot finish the authorization
+                        process. Not in use anymore from LINE SDK 5.2.4. Code 3006.</li>
+<li>malformedRedirectURL: The received <code>URL</code> object while opening the app is invalid or does not
+                    contain necessary information. Code 3007.</li>
+<li>invalidLineURLResultCode: The received <code>URL</code> object while opening the app has an unknown result
+                        code. Code 3008.</li>
+<li>lineClientError: An error occurs in LINE during the authorization process. Code 3009.</li>
+<li>responseStateValueNotMatching: Failed to verify the <code>state</code> value. The received URL response is
+                             not from the original authorization request. Code 3010.</li>
+<li>webLoginError: An error occurs in the web login flow during the authorization process. Code 3011.</li>
+<li>keychainOperation: An error occurs while accessing the keychain. It prevents the LINE SDK from
+                 loading data from or writing data to the keychain. Code 3012.</li>
+<li>invalidDataInKeychain: The retrieved authorization information from the keychain cannot be
+                     converted to valid data. Code 3013.</li>
+<li>lackOfIDToken: The authorization request contains the OpenID scope, but any ID token is not found
+             in or parsed from the server response. Code 3014.</li>
+<li>JWTPublicKeyNotFound: The public key is not found for a give key ID or the key ID does not exist. Code
+                    3015.</li>
+<li>cryptoError: An error occurred at the LINE SDK crypto part. Usually this indicates a malformed
+           certificate or a key, or an unsupported algorithm is used. For more information, see
+           <code><a href="../Enums/CryptoError.html">CryptoError</a></code>. Code 3016.</li>
+</ul>
+
+                        <a href="../Enums/LineSDKError/AuthorizeErrorReason.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">AuthorizeErrorReason</span> <span class="p">:</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO18GeneralErrorReasonO"></a>
+                    <a name="//apple_ref/swift/Enum/GeneralErrorReason" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO18GeneralErrorReasonO">GeneralErrorReason</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The possible underlying reasons <code>.generalError</code> occurs.</p>
+
+<ul>
+<li>conversionError: Cannot convert <code>string</code> to valid data with <code>encoding</code>. Code 4001.</li>
+<li>parameterError: The method is invoked with an invalid parameter. Code 4002.</li>
+<li>notOriginalTask: The image download task finished but it is not the original task issued. Code 4003.</li>
+<li>processDiscarded: The process is discarded when a new login process is created. This only
+                happens when <code>allowRecreatingLoginProcess</code> in <code><a href="../Classes/LoginManager/Parameters.html">LoginManager.Parameters</a></code> is <code>true</code> 
+                and users are trying to create another login process. Code 4004.</li>
+</ul>
+
+                        <a href="../Enums/LineSDKError/GeneralErrorReason.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">GeneralErrorReason</span> <span class="p">:</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO13requestFailedyA2C18RequestErrorReasonO_tcACmF"></a>
+                    <a name="//apple_ref/swift/Element/requestFailed(reason:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO13requestFailedyA2C18RequestErrorReasonO_tcACmF">requestFailed(reason:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>An error occurred while constructing a request.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="k">case</span> <span class="nf">requestFailed</span><span class="p">(</span><span class="nv">reason</span><span class="p">:</span> <span class="kt"><a href="../Enums/LineSDKError/RequestErrorReason.html">RequestErrorReason</a></span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO14responseFailedyA2C19ResponseErrorReasonO_tcACmF"></a>
+                    <a name="//apple_ref/swift/Element/responseFailed(reason:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO14responseFailedyA2C19ResponseErrorReasonO_tcACmF">responseFailed(reason:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>An error occurred while handling a response.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="k">case</span> <span class="nf">responseFailed</span><span class="p">(</span><span class="nv">reason</span><span class="p">:</span> <span class="kt"><a href="../Enums/LineSDKError/ResponseErrorReason.html">ResponseErrorReason</a></span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO15authorizeFailedyA2C20AuthorizeErrorReasonO_tcACmF"></a>
+                    <a name="//apple_ref/swift/Element/authorizeFailed(reason:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO15authorizeFailedyA2C20AuthorizeErrorReasonO_tcACmF">authorizeFailed(reason:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>An error occurred while authorizing a user.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="k">case</span> <span class="nf">authorizeFailed</span><span class="p">(</span><span class="nv">reason</span><span class="p">:</span> <span class="kt"><a href="../Enums/LineSDKError/AuthorizeErrorReason.html">AuthorizeErrorReason</a></span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO12generalErroryA2C07GeneralE6ReasonO_tcACmF"></a>
+                    <a name="//apple_ref/swift/Element/generalError(reason:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO12generalErroryA2C07GeneralE6ReasonO_tcACmF">generalError(reason:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>An error occurred while performing another process in the LINE SDK.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="k">case</span> <span class="nf">generalError</span><span class="p">(</span><span class="nv">reason</span><span class="p">:</span> <span class="kt"><a href="../Enums/LineSDKError/GeneralErrorReason.html">GeneralErrorReason</a></span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO12untypedErroryACs0E0_p_tcACmF"></a>
+                    <a name="//apple_ref/swift/Element/untypedError(error:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO12untypedErroryACs0E0_p_tcACmF">untypedError(error:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>An error not defined in the LINE SDK occurred.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="k">case</span> <span class="nf">untypedError</span><span class="p">(</span><span class="nv">error</span><span class="p">:</span> <span class="kt">Error</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <div class="task-name-container">
+                <a name="/Classifies%20the%20Error"></a>
+                <a name="//apple_ref/swift/Section/Classifies the Error" class="dashAnchor"></a>
+                <a href="#/Classifies%20the%20Error">
+                  <h3 class="section-name">Classifies the Error</h3>
+                </a>
+              </div>
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO14isRequestErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isRequestError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO14isRequestErrorSbvp">isRequestError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a request error.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isRequestError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO15isResponseErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isResponseError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO15isResponseErrorSbvp">isResponseError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a response error.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isResponseError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO16isAuthorizeErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isAuthorizeError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO16isAuthorizeErrorSbvp">isAuthorizeError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is an authorization error.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isAuthorizeError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO14isGeneralErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isGeneralError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO14isGeneralErrorSbvp">isGeneralError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a general error.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isGeneralError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <div class="task-name-container">
+                <a name="/Convenience%20Properties"></a>
+                <a name="//apple_ref/swift/Section/Convenience Properties" class="dashAnchor"></a>
+                <a href="#/Convenience%20Properties">
+                  <h3 class="section-name">Convenience Properties</h3>
+                </a>
+              </div>
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO15isUserCancelledSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isUserCancelled" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO15isUserCancelledSbvp">isUserCancelled</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is an authorization error and the reason is
+<code>.userCancelled</code>.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isUserCancelled</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO12isBadRequestSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isBadRequest" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO12isBadRequestSbvp">isBadRequest</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a bad request error.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isBadRequest</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO19isRefreshTokenErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isRefreshTokenError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO19isRefreshTokenErrorSbvp">isRefreshTokenError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a refresh token error. Typically, when the user uses
+an expired access token to send a public API request, an automatic token refresh operation with the
+current refresh token will be triggered. This error typically occurs when the refresh token also
+expires or is invalid. If this error occurs, let the user log in again before you can continue to
+access the LINE Platform.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isRefreshTokenError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO17isPermissionErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isPermissionError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO17isPermissionErrorSbvp">isPermissionError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a permission error. This typically means you
+do not have sufficient permissions to access an endpoint of the LINE Platform.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isPermissionError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO12isTokenErrorSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isTokenError" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO12isTokenErrorSbvp">isTokenError</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is an access token error. Usually, it means the user&rsquo;s
+access token is expired or malformed.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isTokenError</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO15isResponseError10statusCodeSbSi_tF"></a>
+                    <a name="//apple_ref/swift/Method/isResponseError(statusCode:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO15isResponseError10statusCodeSbSi_tF">isResponseError(statusCode:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks whether this lineSDKError object&rsquo;s status code matches a specified value.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">isResponseError</span><span class="p">(</span><span class="nv">statusCode</span><span class="p">:</span> <span class="kt">Int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Bool</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>statusCode</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The HTTP status code to compare against the <code>LineSDKError</code> object.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p><code>true</code> if <code>self</code> is an <code>.invalidHTTPStatusAPIError</code> with the given <code>statusCode</code>;
+       <code>false</code> otherwise.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO19isURLSessionTimeOutSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isURLSessionTimeOut" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO19isURLSessionTimeOutSbvp">isURLSessionTimeOut</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the <code>LineSDKError</code> is a timeout error caused by the underlying URL
+session error.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isURLSessionTimeOut</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO21isURLSessionErrorCode07sessionfG0SbSi_tF"></a>
+                    <a name="//apple_ref/swift/Method/isURLSessionErrorCode(sessionErrorCode:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO21isURLSessionErrorCode07sessionfG0SbSi_tF">isURLSessionErrorCode(sessionErrorCode:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks whether the <code>LineSDKError</code> is a URL session error with a specified error code.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">isURLSessionErrorCode</span><span class="p">(</span><span class="n">sessionErrorCode</span> <span class="nv">code</span><span class="p">:</span> <span class="kt">Int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Bool</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>code</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The underlying URL session error code. See <code>URLError</code> in the documentation for the
+              Foundation framework.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p><code>true</code> if <code>self</code> is a <code>.URLSessionError</code> error with the given <code>code</code>; <code>false</code> otherwise.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <div class="task-name-container">
+                <a name="/Error%20description"></a>
+                <a name="//apple_ref/swift/Section/Error description" class="dashAnchor"></a>
+                <a href="#/Error%20description">
+                  <h3 class="section-name">Error description</h3>
+                </a>
+              </div>
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK0A8SDKErrorO16errorDescriptionSSSgvp"></a>
+                    <a name="//apple_ref/swift/Property/errorDescription" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK0A8SDKErrorO16errorDescriptionSSSgvp">errorDescription</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Describes the cause of an error in human-readable text.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">errorDescription</span><span class="p">:</span> <span class="kt">String</span><span class="p">?</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <div class="task-name-container">
+                <a name="/NSError%20compatibility"></a>
+                <a name="//apple_ref/swift/Section/NSError compatibility" class="dashAnchor"></a>
+                <a href="#/NSError%20compatibility">
+                  <h3 class="section-name">NSError compatibility</h3>
+                </a>
+              </div>
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:10Foundation13CustomNSErrorP9errorCodeSivp"></a>
+                    <a name="//apple_ref/swift/Property/errorCode" class="dashAnchor"></a>
+                    <a class="token" href="#/s:10Foundation13CustomNSErrorP9errorCodeSivp">errorCode</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">errorCode</span><span class="p">:</span> <span class="kt">Int</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+    <section class="footer">
+      <p>© 2026 <a class="link" href="https://line.me" target="_blank" rel="external noopener">LY Corporation.</a> All rights reserved.</p>
+    </section>
+  </body>
+</div>
+</html>

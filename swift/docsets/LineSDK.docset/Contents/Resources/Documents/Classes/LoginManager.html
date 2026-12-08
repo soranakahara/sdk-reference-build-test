@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>LoginManager Class Reference</title>
+    <link rel="stylesheet" type="text/css" href="../css/jazzy.css" />
+    <link rel="stylesheet" type="text/css" href="../css/highlight.css" />
+    <link rel="stylesheet" type="text/css" href="../css/custom.css" />
+    <meta charset="utf-8">
+    <script src="../js/jquery.min.js" defer></script>
+    <script src="../js/jazzy.js" defer></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-99780509-4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+
+      gtag('config', 'UA-99780509-4');
+    </script>
+    
+    <script src="../js/lunr.min.js" defer></script>
+    <script src="../js/typeahead.jquery.js" defer></script>
+    <script src="../js/jazzy.search.js" defer></script>
+  </head>
+  <body>
+
+    <a name="//apple_ref/swift/Class/LoginManager" class="dashAnchor"></a>
+
+    <a title="LoginManager Class Reference"></a>
+
+    <header class="header">
+      <div class="header-left">
+        <div>
+          <a class="header-link" href="https://developers.line.biz/en/reference/ios-sdk-swift/">
+            <span class="header-title">LINE SDK Docs</span>
+          </a>
+          
+        </div>
+        <nav class="GlobalHeaderNav">
+          <ul>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="/en/" target="_blank" data-navlink="docs_site" data-translate="translate_header_menu_docs_site">LINE Developers Site</a></li>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="https://github.com/line/line-sdk-ios-swift/releases" target="_blank">Releases</a></li>
+          </ul>
+        </nav>
+      </div>
+    
+      <p class="header-col--secondary">
+        <form role="search" action="../search.json">
+          <input type="text" placeholder="Title search" class="doc-search" data-typeahead>
+        </form>
+      </p>
+    
+        <p class="header-col header-col--secondary">
+          <a class="header-link" href="https://github.com/line/line-sdk-ios-swift">
+            <img class="header-icon" src="../img/gh.png"/>
+            View on GitHub
+          </a>
+        </p>
+    
+    </header>
+
+    <p class="breadcrumbs">
+      <a class="breadcrumb" href="../index.html">LineSDK Reference</a>
+      <img class="carat" src="../img/carat.png" />
+      LoginManager Class Reference
+    </p>
+
+    <div class="content-wrapper">
+      <nav class="navigation">
+        <ul class="nav-groups">
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Classes.html">Classes</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/AccessTokenStore.html">AccessTokenStore</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/JSONParsePipeline.html">JSONParsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton.html">LoginButton</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton/ButtonSize.html">– ButtonSize</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html">LoginManager</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/Parameters.html">– Parameters</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/BotPrompt.html">– BotPrompt</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC23WebAuthenticationMethodO">– WebAuthenticationMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/WebPageLanguage.html">– WebPageLanguage</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess.html">LoginProcess</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess/LoginRoute.html">– LoginRoute</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/Session.html">Session</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes.html#/s:7LineSDK11SessionTaskC">SessionTask</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Enums.html">Enumerations</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API.html">API</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API/Auth.html">– Auth</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthenticateMethod.html">AuthenticateMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthorizationStatus.html">AuthorizationStatus</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CallbackQueue.html">CallbackQueue</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ContentType.html">ContentType</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError.html">CryptoError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/AlgorithmsErrorReason.html">– AlgorithmsErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWTErrorReason.html">– JWTErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWKErrorReason.html">– JWKErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/HTTPMethod.html">HTTPMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError.html">LineSDKError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/RequestErrorReason.html">– RequestErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/ResponseErrorReason.html">– ResponseErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/AuthorizeErrorReason.html">– AuthorizeErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipeline.html">ResponsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipelineRedirectorAction.html">ResponsePipelineRedirectorAction</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResultUtil.html">ResultUtil</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Extensions.html">Extensions</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions.html#/AppKit">AppKit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification.html">Notification</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification/Name.html">– Name</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Protocols.html">Protocols</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/DefaultEnumCodable.html">DefaultEnumCodable</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/LoginButtonDelegate.html">LoginButtonDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/OpenChatCreatingControllerDelegate.html">OpenChatCreatingControllerDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/Request.html">Request</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/RequestAdapter.html">RequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineRedirector.html">ResponsePipelineRedirector</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineTerminator.html">ResponsePipelineTerminator</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Structs.html">Structures</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/APIError.html">APIError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessToken.html">AccessToken</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessTokenVerifyResult.html">AccessTokenVerifyResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AnyRequestAdapter.html">AnyRequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/Constant.html">Constant</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest.html">GetBotFriendshipStatusRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest/Response.html">– Response</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK21GetUserProfileRequestV">GetUserProfileRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetVerifyTokenRequest.html">GetVerifyTokenRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/HexColor.html">HexColor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT.html">JWT</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT/Payload.html">– Payload</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LineSDKNotificationKey.html">LineSDKNotificationKey</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginManagerOptions.html">LoginManagerOptions</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginPermission.html">LoginPermission</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginResult.html">LoginResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK4UnitV">Unit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/UserProfile.html">UserProfile</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Typealiases.html">Type Aliases</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Typealiases.html#/s:7LineSDK10Parametersa">Parameters</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <article class="main-content">
+
+        <section class="section">
+          <div class="section-content">
+            <h1>LoginManager</h1>
+              <div class="declaration">
+                <div class="language">
+                  <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">final</span> <span class="kd">class</span> <span class="kt">LoginManager</span> <span class="p">:</span> <span class="kd">@unchecked</span> <span class="kt">Sendable</span></code></pre>
+
+                </div>
+              </div>
+            <p>Represents a login manager. You can set up the LINE SDK configuration, log in and log out the user with the
+LINE authorization flow, and check the authorization status.</p>
+
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-content">
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC6sharedACvpZ"></a>
+                    <a name="//apple_ref/swift/Variable/shared" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC6sharedACvpZ">shared</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The shared instance of the login manager. Always use this instance to interact with the login process of
+the LINE SDK.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">static</span> <span class="k">let</span> <span class="nv">shared</span><span class="p">:</span> <span class="kt">LoginManager</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC14currentProcessAA0cF0CSgvp"></a>
+                    <a name="//apple_ref/swift/Property/currentProcess" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC14currentProcessAA0cF0CSgvp">currentProcess</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The current login process. A non-<code>nil</code> value indicates that there is an ongoing process and the LINE SDK
+is waiting for the login result; <code>nil</code> otherwise.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">private(set)</span> <span class="k">var</span> <span class="nv">currentProcess</span><span class="p">:</span> <span class="kt"><a href="../Classes/LoginProcess.html">LoginProcess</a></span><span class="p">?</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC15isSetupFinishedSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isSetupFinished" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC15isSetupFinishedSbvp">isSetupFinished</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the current <code>LoginManager</code> instance is ready to use. Call the <code>setup</code>
+method to set up the LINE SDK with basic information before you call any other methods or properties
+in the LINE SDK.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isSetupFinished</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC12isAuthorizedSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isAuthorized" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC12isAuthorizedSbvp">isAuthorized</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the user was authorized and an access token exists locally. This method
+does not check whether the access token has been expired. To verify an access token, use the
+<code>API.Auth.verifyAccessToken</code> method.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isAuthorized</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC13isAuthorizingSbvp"></a>
+                    <a name="//apple_ref/swift/Property/isAuthorizing" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC13isAuthorizingSbvp">isAuthorizing</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Checks and returns whether the authorizing process is currently ongoing.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="k">var</span> <span class="nv">isAuthorizing</span><span class="p">:</span> <span class="kt">Bool</span> <span class="p">{</span> <span class="k">get</span> <span class="p">}</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC5setup9channelID16universalLinkURLySS_10Foundation0J0VSgtF"></a>
+                    <a name="//apple_ref/swift/Method/setup(channelID:universalLinkURL:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC5setup9channelID16universalLinkURLySS_10Foundation0J0VSgtF">setup(channelID:universalLinkURL:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Sets up the current <code>LoginManager</code> instance.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    Call this method before you access any other methods or properties in the LINE SDK. Call this method
+only once because the login manager cannot be set up multiple times.
+
+</div>
+
+<p>We strongly suggest that you specify a valid universal link URL. Set up your own universal link
+callback for your channel by following the guide on the LINE Developers site. When the callback is set
+properly, LINE will try to bring up your app with the universal link first, which improves the
+security of the authorization flow and protects your data. If the <code>universalLinkURL</code> parameter is
+<code>nil</code>, only a custom URL scheme will be used to open your app after the authorization in LINE
+is complete.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">setup</span><span class="p">(</span><span class="nv">channelID</span><span class="p">:</span> <span class="kt">String</span><span class="p">,</span> <span class="nv">universalLinkURL</span><span class="p">:</span> <span class="kt">URL</span><span class="p">?)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>channelID</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The channel ID for your app.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>universalLinkURL</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The universal link used to navigate back to your app from LINE.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC5resetyyF"></a>
+                    <a name="//apple_ref/swift/Method/reset()" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC5resetyyF">reset()</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Resets the LINE SDK to its initial state.</p>
+
+<p>This method clears all SDK configurations, shared instances, and cancels any ongoing login process.
+After calling this method, you must call <code><a href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC5setup9channelID16universalLinkURLySS_10Foundation0J0VSgtF">setup(channelID:universalLinkURL:)</a></code> again before using
+any other SDK functionality.</p>
+<div class="aside aside-important">
+    <p class="aside-title">Important</p>
+    <p>Access tokens remain stored in the keychain and are scoped by channel ID. Resetting with the
+         same channel reuses the existing token. Call <code><a href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC6logoutyyYaKF">logout()</a></code> before <code>reset()</code> if you need to remove
+         cached credentials.</p>
+
+</div><div class="aside aside-warning">
+    <p class="aside-title">Warning</p>
+    <p>If there is an ongoing login process when this method is called, the login completion
+      handler will be invoked with a <code>LineSDKError.generalError(reason: .loginManagerReset)</code> error.</p>
+
+</div><div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    <p>This method is <code>@MainActor</code> isolated. Call it on the main thread to ensure the login
+    process cancellation is delivered immediately.</p>
+
+</div>
+<h2 id='usage-example' class='heading'>Usage Example</h2>
+<pre class="highlight swift"><code><span class="c1">// Reset the SDK to switch to a different channel</span>
+<span class="kt">LoginManager</span><span class="o">.</span><span class="n">shared</span><span class="o">.</span><span class="nf">reset</span><span class="p">()</span>
+<span class="kt">LoginManager</span><span class="o">.</span><span class="n">shared</span><span class="o">.</span><span class="nf">setup</span><span class="p">(</span><span class="nv">channelID</span><span class="p">:</span> <span class="s">"newChannelID"</span><span class="p">,</span> <span class="nv">universalLinkURL</span><span class="p">:</span> <span class="kc">nil</span><span class="p">)</span>
+</code></pre>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">public</span> <span class="kd">func</span> <span class="nf">reset</span><span class="p">()</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC5login11permissions2in10parameters17completionHandlerAA0C7ProcessCSgShyAA0C10PermissionVG_So16UIViewControllerCSgAC10ParametersVys6ResultOyAA0cP0VAA0A8SDKErrorOGctF"></a>
+                    <a name="//apple_ref/swift/Method/login(permissions:in:parameters:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC5login11permissions2in10parameters17completionHandlerAA0C7ProcessCSgShyAA0C10PermissionVG_So16UIViewControllerCSgAC10ParametersVys6ResultOyAA0cP0VAA0A8SDKErrorOGctF">login(permissions:in:parameters:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Logs in to the LINE Platform.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    <p>Only one process can be started at a time. Do not call this method again to start a new login process
+before <code>completion</code> is invoked.</p>
+
+</div>
+
+<p>If the value of <code>permissions</code> contains <code>.profile</code>, the user profile will be retrieved during the login
+process and contained in the <code>userProfile</code> property of the <code><a href="../Structs/LoginResult.html">LoginResult</a></code> object in <code>completion</code>.
+Otherwise, the <code>userProfile</code> property will be <code>nil</code>. Use this profile to identify your user. For
+more information, see <code><a href="../Structs/UserProfile.html">UserProfile</a></code>.</p>
+
+<p>An access token will be issued if the user authorizes your app. This token and a refresh token
+will be automatically stored in the keychain of your app for later use. You do not need to
+refresh the access token manually because any API call will attempt to refresh the access token if
+necessary. However, if you need to refresh the access token manually, use the
+<code>API.Auth.refreshAccessToken(with:)</code> method.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@discardableResult</span>
+<span class="kd">@MainActor</span>
+<span class="kd">public</span> <span class="kd">func</span> <span class="nf">login</span><span class="p">(</span>
+    <span class="nv">permissions</span><span class="p">:</span> <span class="kt">Set</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/LoginPermission.html">LoginPermission</a></span><span class="o">&gt;</span> <span class="o">=</span> <span class="p">[</span><span class="o">.</span><span class="n">profile</span><span class="p">],</span>
+    <span class="k">in</span> <span class="nv">viewController</span><span class="p">:</span> <span class="kt">UIViewController</span><span class="p">?</span> <span class="o">=</span> <span class="kc">nil</span><span class="p">,</span>
+    <span class="nv">parameters</span><span class="p">:</span> <span class="kt">LoginManager</span><span class="o">.</span><span class="kt"><a href="../Classes/LoginManager/Parameters.html">Parameters</a></span> <span class="o">=</span> <span class="o">.</span><span class="nf">init</span><span class="p">(),</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/LoginResult.html">LoginResult</a></span><span class="p">,</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kt"><a href="../Classes/LoginProcess.html">LoginProcess</a></span><span class="p">?</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>permissions</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The set of permissions requested by your app. The default value is
+         <code>[.profile]</code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>viewController</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The the view controller that presents the login view controller. If <code>nil</code>, the topmost
+            view controller in the current view controller hierarchy will be used.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>parameters</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The parameters used during the login process. For more information,
+        see <code><a href="../Classes/LoginManager/Parameters.html">LoginManager.Parameters</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the login action is finished.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p>The <code><a href="../Classes/LoginProcess.html">LoginProcess</a></code> object which indicates that this method has started the login process.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC6logout17completionHandleryys6ResultOyytAA0A8SDKErrorOGYbc_tF"></a>
+                    <a name="//apple_ref/swift/Method/logout(completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC6logout17completionHandleryys6ResultOyytAA0A8SDKErrorOGYbc_tF">logout(completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Logs out the current user by revoking the refresh token and all its corresponding access tokens.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">logout</span><span class="p">(</span><span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="p">(),</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the logout action is finished.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC6logoutyyYaKF"></a>
+                    <a name="//apple_ref/swift/Method/logout()" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC6logoutyyYaKF">logout()</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Logs out the current user by revoking the refresh token and all its corresponding access tokens.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">logout</span><span class="p">()</span> <span class="k">async</span> <span class="k">throws</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC11application_4open7optionsSbSo13UIApplicationC_10Foundation3URLVSgSDySo0H17OpenURLOptionsKeyaypGtF"></a>
+                    <a name="//apple_ref/swift/Method/application(_:open:options:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC11application_4open7optionsSbSo13UIApplicationC_10Foundation3URLVSgSDySo0H17OpenURLOptionsKeyaypGtF">application(_:open:options:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Asks this <code>LoginManager</code> object to handle a URL callback from either LINE or the web login flow.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    This method has the same method signature as in the methods of the <code>UIApplicationDelegate</code>
+    protocol. Pass all arguments to this method without any modification.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">public</span> <span class="kd">func</span> <span class="nf">application</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">app</span><span class="p">:</span> <span class="kt">UIApplication</span><span class="p">,</span>
+    <span class="kd">open</span> <span class="nv">url</span><span class="p">:</span> <span class="kt">URL</span><span class="p">?,</span>
+    <span class="nv">options</span><span class="p">:</span> <span class="p">[</span><span class="kt">UIApplication</span><span class="o">.</span><span class="kt">OpenURLOptionsKey</span> <span class="p">:</span> <span class="kt">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">[:])</span> <span class="o">-&gt;</span> <span class="kt">Bool</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>app</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The singleton app object.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>url</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The URL resource to open. This resource should be the one passed from the iOS system through the
+ related method of the <code>UIApplicationDelegate</code> protocol.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>options</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>A dictionary of the URL handling options passed from the related method of the
+     <code>UIApplicationDelegate</code> protocol.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p><code>true</code> if <code>url</code> has been successfully handled; <code>false</code> otherwise.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC22nonisolatedApplication_4open7optionsSbSo13UIApplicationC_10Foundation3URLVSgSDySo0I17OpenURLOptionsKeyaypGtF"></a>
+                    <a name="//apple_ref/swift/Method/nonisolatedApplication(_:open:options:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC22nonisolatedApplication_4open7optionsSbSo13UIApplicationC_10Foundation3URLVSgSDySo0I17OpenURLOptionsKeyaypGtF">nonisolatedApplication(_:open:options:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>A non-isolated version of the <code><a href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC11application_4open7optionsSbSo13UIApplicationC_10Foundation3URLVSgSDySo0H17OpenURLOptionsKeyaypGtF">application(_:open:options:)</a></code> method.
+This is temporarily for Flutter SDK use only, as the Flutter SDK is not marking <code>@MainActor</code> in the <code>FlutterApplicationLifeCycleDelegate</code>.</p>
+<div class="aside aside-warning">
+    <p class="aside-title">Warning</p>
+    Prefer using the isolated <code><a href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC11application_4open7optionsSbSo13UIApplicationC_10Foundation3URLVSgSDySo0H17OpenURLOptionsKeyaypGtF">application(_:open:options:)</a></code> version whenever possible.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">nonisolatedApplication</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">app</span><span class="p">:</span> <span class="kt">UIApplication</span><span class="p">,</span>
+    <span class="kd">open</span> <span class="nv">url</span><span class="p">:</span> <span class="kt">URL</span><span class="p">?,</span>
+    <span class="nv">options</span><span class="p">:</span> <span class="p">[</span><span class="kt">UIApplication</span><span class="o">.</span><span class="kt">OpenURLOptionsKey</span> <span class="p">:</span> <span class="kt">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">[:])</span> <span class="o">-&gt;</span> <span class="kt">Bool</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <div class="task-name-container">
+                <a name="/Deprecated"></a>
+                <a name="//apple_ref/swift/Section/Deprecated" class="dashAnchor"></a>
+                <a href="#/Deprecated">
+                  <h3 class="section-name">Deprecated</h3>
+                </a>
+              </div>
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC24preferredWebPageLanguageAC0fgH0VSgvp"></a>
+                    <a name="//apple_ref/swift/Property/preferredWebPageLanguage" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC24preferredWebPageLanguageAC0fgH0VSgvp">preferredWebPageLanguage</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Sets the preferred language used when logging in with the web authorization flow.</p>
+
+<p>If not set, the web authentication flow shows the login page in the user&rsquo;s device language, or falls
+back to English. Once set, the web page will be displayed in the preferred language.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    This property does not affect the preferred language when LINE is used for authorization.
+LINE and the login screen are always displayed in the user&rsquo;s device language.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@available</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">deprecated</span><span class="p">,</span> <span class="nv">message</span><span class="p">:</span> <span class="s">"Set the preferred language in a `LoginManager.Parameters` value and use</span><span class="se">\n</span><span class="s">`login(permissions:in:parameters:completionHandler:﹚` instead.</span><span class="se">\"</span><span class="s">﹚"</span><span class="p">)</span>
+<span class="kd">public</span> <span class="k">var</span> <span class="nv">preferredWebPageLanguage</span><span class="p">:</span> <span class="kt"><a href="../Classes/LoginManager/WebPageLanguage.html">WebPageLanguage</a></span><span class="p">?</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC5login11permissions2in7options17completionHandlerAA0C7ProcessCSgShyAA0C10PermissionVG_So16UIViewControllerCSgAA0cD7OptionsVys6ResultOyAA0cP0VAA0A8SDKErrorOGctF"></a>
+                    <a name="//apple_ref/swift/Method/login(permissions:in:options:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC5login11permissions2in7options17completionHandlerAA0C7ProcessCSgShyAA0C10PermissionVG_So16UIViewControllerCSgAA0cD7OptionsVys6ResultOyAA0cP0VAA0A8SDKErrorOGctF">login(permissions:in:options:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Logs in to the LINE Platform.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    <p>Only one process can be started at a time. Do not call this method again to start a new login process
+before <code>completion</code> is invoked.</p>
+
+</div>
+
+<p>If the value of <code>permissions</code> is <code>.profile</code>, the user profile will be retrieved during the login
+process and contained in the <code>userProfile</code> property of the <code><a href="../Structs/LoginResult.html">LoginResult</a></code> object in <code>completion</code>.
+Otherwise, the <code>userProfile</code> property will be <code>nil</code>. Use this profile to identify your user. For
+more information, see <code><a href="../Structs/UserProfile.html">UserProfile</a></code>.</p>
+
+<p>An access token will be issued if the user authorizes your app. This token and a refresh token
+will be automatically stored in the keychain of your app for later use. You do not need to
+refresh the access token manually because any API call will attempt to refresh the access token if
+necessary. However, if you need to refresh the access token manually, use the
+<code>API.Auth.refreshAccessToken(with:)</code> method.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@available</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">deprecated</span><span class="p">,</span> <span class="nv">message</span><span class="p">:</span> <span class="s">"Convert the `options` to a `LoginManager.Parameters` value and</span><span class="se">\n</span><span class="s">use `login(permissions:in:parameters:completionHandler:﹚` instead.</span><span class="se">\"</span><span class="s">﹚"</span><span class="p">)</span>
+<span class="kd">@discardableResult</span>
+<span class="kd">@MainActor</span>
+<span class="kd">public</span> <span class="kd">func</span> <span class="nf">login</span><span class="p">(</span>
+    <span class="nv">permissions</span><span class="p">:</span> <span class="kt">Set</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/LoginPermission.html">LoginPermission</a></span><span class="o">&gt;</span> <span class="o">=</span> <span class="p">[</span><span class="o">.</span><span class="n">profile</span><span class="p">],</span>
+    <span class="k">in</span> <span class="nv">viewController</span><span class="p">:</span> <span class="kt">UIViewController</span><span class="p">?</span> <span class="o">=</span> <span class="kc">nil</span><span class="p">,</span>
+    <span class="nv">options</span><span class="p">:</span> <span class="kt"><a href="../Structs/LoginManagerOptions.html">LoginManagerOptions</a></span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/LoginResult.html">LoginResult</a></span><span class="p">,</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt"><a href="../Classes/LoginProcess.html">LoginProcess</a></span><span class="p">?</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>permissions</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The set of permissions requested by your app. The default value is
+         <code>[.profile]</code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>viewController</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The the view controller that presents the login view controller. If <code>nil</code>, the topmost
+            view controller in the current view controller hierarchy will be used.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>options</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The options used during the login process. For more information, see <code><a href="../Structs/LoginManagerOptions.html">LoginManagerOptions</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the login action is finished.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p>The <code><a href="../Classes/LoginProcess.html">LoginProcess</a></code> object which indicates that this method has started the login process.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC10ParametersV"></a>
+                    <a name="//apple_ref/swift/Struct/Parameters" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC10ParametersV">Parameters</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Parameters used during login.</p>
+
+                        <a href="../Classes/LoginManager/Parameters.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">struct</span> <span class="kt">Parameters</span> <span class="p">:</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC9BotPromptO"></a>
+                    <a name="//apple_ref/swift/Enum/BotPrompt" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC9BotPromptO">BotPrompt</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The style for showing the &ldquo;Add LINE Official Account as friend&rdquo; prompt on the consent screen.</p>
+
+                        <a href="../Classes/LoginManager/BotPrompt.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">BotPrompt</span> <span class="p">:</span> <span class="kt">String</span><span class="p">,</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC23WebAuthenticationMethodO"></a>
+                    <a name="//apple_ref/swift/Enum/WebAuthenticationMethod" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC23WebAuthenticationMethodO">WebAuthenticationMethod</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The method used for the authentication when using the web authentication flow.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">WebAuthenticationMethod</span> <span class="p">:</span> <span class="kt">String</span><span class="p">,</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK12LoginManagerC15WebPageLanguageV"></a>
+                    <a name="//apple_ref/swift/Struct/WebPageLanguage" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK12LoginManagerC15WebPageLanguageV">WebPageLanguage</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Represents the language used in the web page.</p>
+
+                        <a href="../Classes/LoginManager/WebPageLanguage.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">struct</span> <span class="kt">WebPageLanguage</span> <span class="p">:</span> <span class="kt">Sendable</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+    <section class="footer">
+      <p>© 2026 <a class="link" href="https://line.me" target="_blank" rel="external noopener">LY Corporation.</a> All rights reserved.</p>
+    </section>
+  </body>
+</div>
+</html>

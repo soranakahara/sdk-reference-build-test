@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>OpenChatCreatingControllerDelegate Protocol Reference</title>
+    <link rel="stylesheet" type="text/css" href="../css/jazzy.css" />
+    <link rel="stylesheet" type="text/css" href="../css/highlight.css" />
+    <link rel="stylesheet" type="text/css" href="../css/custom.css" />
+    <meta charset="utf-8">
+    <script src="../js/jquery.min.js" defer></script>
+    <script src="../js/jazzy.js" defer></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-99780509-4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+
+      gtag('config', 'UA-99780509-4');
+    </script>
+    
+    <script src="../js/lunr.min.js" defer></script>
+    <script src="../js/typeahead.jquery.js" defer></script>
+    <script src="../js/jazzy.search.js" defer></script>
+  </head>
+  <body>
+
+    <a name="//apple_ref/swift/Protocol/OpenChatCreatingControllerDelegate" class="dashAnchor"></a>
+
+    <a title="OpenChatCreatingControllerDelegate Protocol Reference"></a>
+
+    <header class="header">
+      <div class="header-left">
+        <div>
+          <a class="header-link" href="https://developers.line.biz/en/reference/ios-sdk-swift/">
+            <span class="header-title">LINE SDK Docs</span>
+          </a>
+          
+        </div>
+        <nav class="GlobalHeaderNav">
+          <ul>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="/en/" target="_blank" data-navlink="docs_site" data-translate="translate_header_menu_docs_site">LINE Developers Site</a></li>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="https://github.com/line/line-sdk-ios-swift/releases" target="_blank">Releases</a></li>
+          </ul>
+        </nav>
+      </div>
+    
+      <p class="header-col--secondary">
+        <form role="search" action="../search.json">
+          <input type="text" placeholder="Title search" class="doc-search" data-typeahead>
+        </form>
+      </p>
+    
+        <p class="header-col header-col--secondary">
+          <a class="header-link" href="https://github.com/line/line-sdk-ios-swift">
+            <img class="header-icon" src="../img/gh.png"/>
+            View on GitHub
+          </a>
+        </p>
+    
+    </header>
+
+    <p class="breadcrumbs">
+      <a class="breadcrumb" href="../index.html">LineSDK Reference</a>
+      <img class="carat" src="../img/carat.png" />
+      OpenChatCreatingControllerDelegate Protocol Reference
+    </p>
+
+    <div class="content-wrapper">
+      <nav class="navigation">
+        <ul class="nav-groups">
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Classes.html">Classes</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/AccessTokenStore.html">AccessTokenStore</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/JSONParsePipeline.html">JSONParsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton.html">LoginButton</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton/ButtonSize.html">– ButtonSize</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html">LoginManager</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/Parameters.html">– Parameters</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/BotPrompt.html">– BotPrompt</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC23WebAuthenticationMethodO">– WebAuthenticationMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/WebPageLanguage.html">– WebPageLanguage</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess.html">LoginProcess</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess/LoginRoute.html">– LoginRoute</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/Session.html">Session</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes.html#/s:7LineSDK11SessionTaskC">SessionTask</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Enums.html">Enumerations</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API.html">API</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API/Auth.html">– Auth</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthenticateMethod.html">AuthenticateMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthorizationStatus.html">AuthorizationStatus</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CallbackQueue.html">CallbackQueue</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ContentType.html">ContentType</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError.html">CryptoError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/AlgorithmsErrorReason.html">– AlgorithmsErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWTErrorReason.html">– JWTErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWKErrorReason.html">– JWKErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/HTTPMethod.html">HTTPMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError.html">LineSDKError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/RequestErrorReason.html">– RequestErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/ResponseErrorReason.html">– ResponseErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/AuthorizeErrorReason.html">– AuthorizeErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipeline.html">ResponsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipelineRedirectorAction.html">ResponsePipelineRedirectorAction</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResultUtil.html">ResultUtil</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Extensions.html">Extensions</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions.html#/AppKit">AppKit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification.html">Notification</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification/Name.html">– Name</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Protocols.html">Protocols</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/DefaultEnumCodable.html">DefaultEnumCodable</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/LoginButtonDelegate.html">LoginButtonDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/OpenChatCreatingControllerDelegate.html">OpenChatCreatingControllerDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/Request.html">Request</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/RequestAdapter.html">RequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineRedirector.html">ResponsePipelineRedirector</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineTerminator.html">ResponsePipelineTerminator</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Structs.html">Structures</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/APIError.html">APIError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessToken.html">AccessToken</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessTokenVerifyResult.html">AccessTokenVerifyResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AnyRequestAdapter.html">AnyRequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/Constant.html">Constant</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest.html">GetBotFriendshipStatusRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest/Response.html">– Response</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK21GetUserProfileRequestV">GetUserProfileRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetVerifyTokenRequest.html">GetVerifyTokenRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/HexColor.html">HexColor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT.html">JWT</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT/Payload.html">– Payload</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LineSDKNotificationKey.html">LineSDKNotificationKey</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginManagerOptions.html">LoginManagerOptions</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginPermission.html">LoginPermission</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginResult.html">LoginResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK4UnitV">Unit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/UserProfile.html">UserProfile</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Typealiases.html">Type Aliases</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Typealiases.html#/s:7LineSDK10Parametersa">Parameters</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <article class="main-content">
+
+        <section class="section">
+          <div class="section-content">
+            <h1>OpenChatCreatingControllerDelegate</h1>
+              <div class="declaration">
+                <div class="language">
+                  <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">public</span> <span class="kd">protocol</span> <span class="kt">OpenChatCreatingControllerDelegate</span> <span class="p">:</span> <span class="kt">AnyObject</span></code></pre>
+
+                </div>
+              </div>
+            <p>A set of methods that your delegate object could implement to receive open chat controller events when user interacts
+with the interface.</p>
+
+<p>The methods of this protocol notify your delegate when an event happens in the owner <code><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></code>.
+Although specifying a delegate object for <code><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></code> isn&rsquo;t strictly required, we strongly recommend
+that you do so.</p>
+
+<p>Without implementing the delegate methods, you can&rsquo;t receive information about events like network failure, user
+cancellation or open chat creating done.</p>
+
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-content">
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_09didCreateD4Room04withE4ItemyAA0cdeF0C_AA0cdK4InfoVAA0cdkeM0VtF"></a>
+                    <a name="//apple_ref/swift/Method/openChatCreatingController(_:didCreateChatRoom:withCreatingItem:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_09didCreateD4Room04withE4ItemyAA0cdeF0C_AA0cdK4InfoVAA0cdkeM0VtF">openChatCreatingController(_:didCreateChatRoom:withCreatingItem:)</a>
+                    </code>
+                      <span class="declaration-note">
+                        Default implementation
+                      </span>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Tells the delegate that the new open chat room is created successfully.</p>
+
+                      </div>
+                      <h4>Default Implementation</h4>
+                      <div class="default_impl abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">func</span> <span class="nf">openChatCreatingController</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">controller</span><span class="p">:</span> <span class="kt"><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></span><span class="p">,</span>
+    <span class="n">didCreateChatRoom</span> <span class="nv">room</span><span class="p">:</span> <span class="kt">OpenChatRoomInfo</span><span class="p">,</span>
+    <span class="n">withCreatingItem</span> <span class="nv">item</span><span class="p">:</span> <span class="kt">OpenChatRoomCreatingItem</span>
+<span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>controller</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The controller object for this event.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>room</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>Information of the created chat room.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>item</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The basic setting of the room when creating.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_16didFailWithError04withE4Item014presentingViewF0yAA0cdeF0C_AA0A8SDKErrorOAA0cd4RoomeN0VSo06UIViewF0CtF"></a>
+                    <a name="//apple_ref/swift/Method/openChatCreatingController(_:didFailWithError:withCreatingItem:presentingViewController:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_16didFailWithError04withE4Item014presentingViewF0yAA0cdeF0C_AA0A8SDKErrorOAA0cd4RoomeN0VSo06UIViewF0CtF">openChatCreatingController(_:didFailWithError:withCreatingItem:presentingViewController:)</a>
+                    </code>
+                      <span class="declaration-note">
+                        Default implementation
+                      </span>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Tells the delegate that an error happens during the room creation request.</p>
+
+<p>This delegate method will only be called during the creation operation, after the <code><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></code>
+collected all necessary open chat room information from user input. The collected information is in the
+<code>item</code> parameter.</p>
+
+<p>If a user term related error happens before the LINE SDK has a chance to collect user input, another delegate
+method, <code>openChatCreatingController(_:didEncounterUserAgreementError:presentingViewController:)</code> will be called.</p>
+
+                      </div>
+                      <h4>Default Implementation</h4>
+                      <div class="default_impl abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">func</span> <span class="nf">openChatCreatingController</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">controller</span><span class="p">:</span> <span class="kt"><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></span><span class="p">,</span>
+    <span class="n">didFailWithError</span> <span class="nv">error</span><span class="p">:</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="p">,</span>
+    <span class="n">withCreatingItem</span> <span class="nv">item</span><span class="p">:</span> <span class="kt">OpenChatRoomCreatingItem</span><span class="p">,</span>
+    <span class="nv">presentingViewController</span><span class="p">:</span> <span class="kt">UIViewController</span>
+<span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>controller</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The controller object for this event.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>error</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>A value containing the details of the error.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>item</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The basic setting of the room when creating.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>presentingViewController</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The view controller which presents the current room creating view controller.
+                      Present your error handling UI with this view controller, if needed.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_30shouldPreventUserTermAlertFromSbAA0cdeF0C_So06UIViewF0CtF"></a>
+                    <a name="//apple_ref/swift/Method/openChatCreatingController(_:shouldPreventUserTermAlertFrom:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_30shouldPreventUserTermAlertFromSbAA0cdeF0C_So06UIViewF0CtF">openChatCreatingController(_:shouldPreventUserTermAlertFrom:)</a>
+                    </code>
+                      <span class="declaration-note">
+                        Default implementation
+                      </span>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Tells the delegate that an error happens when checking the user agreement status for open chat.</p>
+
+<p>To create an open chat room, the user must accept the user agreement term of Open Chat. An
+<code><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></code> will check the agreement status and determine whether the user already agreed with
+it.</p>
+
+<p>This delegate method will only be called during checking user agreement status before the user can input the
+room information or create the room actually.</p>
+
+<p>If not implemented, a default alert will be shown to ask the user to check their agreement status, or open the
+LINE app if it is installed, to agree the term. You can override this behavior and UI by providing your own
+implementation of this delegate method, and return a <code>true</code> to tell LINE SDK you have handled the case.</p>
+
+                      </div>
+                      <h4>Default Implementation</h4>
+                      <div class="default_impl abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">func</span> <span class="nf">openChatCreatingController</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">controller</span><span class="p">:</span> <span class="kt"><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></span><span class="p">,</span>
+    <span class="n">shouldPreventUserTermAlertFrom</span> <span class="nv">presentingViewController</span><span class="p">:</span> <span class="kt">UIViewController</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Bool</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>controller</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The controller object for this event.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>error</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>A value containing the details of the error.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>presentingViewController</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The view controller which presents the current room creating view controller.
+                      Present your error handling UI with this view controller, if needed.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p>A flag indicates whether LINE SDK should prevent displaying a default alert when the user agreement is not
+accepted yet.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendef9DidCancelE0yyAA0cdeF0CF"></a>
+                    <a name="//apple_ref/swift/Method/openChatCreatingControllerDidCancelCreating(_:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendef9DidCancelE0yyAA0cdeF0CF">openChatCreatingControllerDidCancelCreating(_:)</a>
+                    </code>
+                      <span class="declaration-note">
+                        Default implementation
+                      </span>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Tells the delegate that the user cancelled the open chat creating action.</p>
+
+                      </div>
+                      <h4>Default Implementation</h4>
+                      <div class="default_impl abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">func</span> <span class="nf">openChatCreatingControllerDidCancelCreating</span><span class="p">(</span><span class="n">_</span> <span class="nv">controller</span><span class="p">:</span> <span class="kt"><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>controller</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The controller object for this event.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_011willPresente10NavigationF0yAA0cdeF0C_AA0cdekF0CtF"></a>
+                    <a name="//apple_ref/swift/Method/openChatCreatingController(_:willPresentCreatingNavigationController:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK34OpenChatCreatingControllerDelegateP04opendeF0_011willPresente10NavigationF0yAA0cdeF0C_AA0cdekF0CtF">openChatCreatingController(_:willPresentCreatingNavigationController:)</a>
+                    </code>
+                      <span class="declaration-note">
+                        Default implementation
+                      </span>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Tells the delegate that the open chat creating view controller is about to be presented. It is a chance that
+you can do some customization for style of the presented view controller to match your app&rsquo;s UI better.</p>
+
+                      </div>
+                      <h4>Default Implementation</h4>
+                      <div class="default_impl abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">func</span> <span class="nf">openChatCreatingController</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">controller</span><span class="p">:</span> <span class="kt"><a href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a></span><span class="p">,</span>
+    <span class="n">willPresentCreatingNavigationController</span> <span class="nv">navigationController</span><span class="p">:</span> <span class="kt">OpenChatCreatingNavigationController</span>
+<span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>controller</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The controller object for this event.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>navigationController</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The <code>OpenChatCreatingNavigationController</code> which is about to show.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+    <section class="footer">
+      <p>© 2026 <a class="link" href="https://line.me" target="_blank" rel="external noopener">LY Corporation.</a> All rights reserved.</p>
+    </section>
+  </body>
+</div>
+</html>

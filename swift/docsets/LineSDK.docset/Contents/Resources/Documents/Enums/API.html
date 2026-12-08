@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>API Enumeration Reference</title>
+    <link rel="stylesheet" type="text/css" href="../css/jazzy.css" />
+    <link rel="stylesheet" type="text/css" href="../css/highlight.css" />
+    <link rel="stylesheet" type="text/css" href="../css/custom.css" />
+    <meta charset="utf-8">
+    <script src="../js/jquery.min.js" defer></script>
+    <script src="../js/jazzy.js" defer></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-99780509-4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+
+      gtag('config', 'UA-99780509-4');
+    </script>
+    
+    <script src="../js/lunr.min.js" defer></script>
+    <script src="../js/typeahead.jquery.js" defer></script>
+    <script src="../js/jazzy.search.js" defer></script>
+  </head>
+  <body>
+
+    <a name="//apple_ref/swift/Enum/API" class="dashAnchor"></a>
+
+    <a title="API Enumeration Reference"></a>
+
+    <header class="header">
+      <div class="header-left">
+        <div>
+          <a class="header-link" href="https://developers.line.biz/en/reference/ios-sdk-swift/">
+            <span class="header-title">LINE SDK Docs</span>
+          </a>
+          
+        </div>
+        <nav class="GlobalHeaderNav">
+          <ul>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="/en/" target="_blank" data-navlink="docs_site" data-translate="translate_header_menu_docs_site">LINE Developers Site</a></li>
+            <li><a class="GlobalHeaderNavLink Link-blank" href="https://github.com/line/line-sdk-ios-swift/releases" target="_blank">Releases</a></li>
+          </ul>
+        </nav>
+      </div>
+    
+      <p class="header-col--secondary">
+        <form role="search" action="../search.json">
+          <input type="text" placeholder="Title search" class="doc-search" data-typeahead>
+        </form>
+      </p>
+    
+        <p class="header-col header-col--secondary">
+          <a class="header-link" href="https://github.com/line/line-sdk-ios-swift">
+            <img class="header-icon" src="../img/gh.png"/>
+            View on GitHub
+          </a>
+        </p>
+    
+    </header>
+
+    <p class="breadcrumbs">
+      <a class="breadcrumb" href="../index.html">LineSDK Reference</a>
+      <img class="carat" src="../img/carat.png" />
+      API Enumeration Reference
+    </p>
+
+    <div class="content-wrapper">
+      <nav class="navigation">
+        <ul class="nav-groups">
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Classes.html">Classes</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/AccessTokenStore.html">AccessTokenStore</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/JSONParsePipeline.html">JSONParsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton.html">LoginButton</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginButton/ButtonSize.html">– ButtonSize</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html">LoginManager</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/Parameters.html">– Parameters</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/BotPrompt.html">– BotPrompt</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager.html#/s:7LineSDK12LoginManagerC23WebAuthenticationMethodO">– WebAuthenticationMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginManager/WebPageLanguage.html">– WebPageLanguage</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess.html">LoginProcess</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/LoginProcess/LoginRoute.html">– LoginRoute</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/OpenChatCreatingController.html">OpenChatCreatingController</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/Session.html">Session</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes.html#/s:7LineSDK11SessionTaskC">SessionTask</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Enums.html">Enumerations</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API.html">API</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/API/Auth.html">– Auth</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthenticateMethod.html">AuthenticateMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/AuthorizationStatus.html">AuthorizationStatus</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CallbackQueue.html">CallbackQueue</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ContentType.html">ContentType</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError.html">CryptoError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/AlgorithmsErrorReason.html">– AlgorithmsErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWTErrorReason.html">– JWTErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/JWKErrorReason.html">– JWKErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/CryptoError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/HTTPMethod.html">HTTPMethod</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError.html">LineSDKError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/RequestErrorReason.html">– RequestErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/ResponseErrorReason.html">– ResponseErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/AuthorizeErrorReason.html">– AuthorizeErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/LineSDKError/GeneralErrorReason.html">– GeneralErrorReason</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipeline.html">ResponsePipeline</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResponsePipelineRedirectorAction.html">ResponsePipelineRedirectorAction</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Enums/ResultUtil.html">ResultUtil</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Extensions.html">Extensions</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions.html#/AppKit">AppKit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification.html">Notification</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Extensions/Notification/Name.html">– Name</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Protocols.html">Protocols</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/DefaultEnumCodable.html">DefaultEnumCodable</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/LoginButtonDelegate.html">LoginButtonDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/OpenChatCreatingControllerDelegate.html">OpenChatCreatingControllerDelegate</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/Request.html">Request</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/RequestAdapter.html">RequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineRedirector.html">ResponsePipelineRedirector</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/ResponsePipelineTerminator.html">ResponsePipelineTerminator</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Structs.html">Structures</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/APIError.html">APIError</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessToken.html">AccessToken</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AccessTokenVerifyResult.html">AccessTokenVerifyResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/AnyRequestAdapter.html">AnyRequestAdapter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/Constant.html">Constant</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest.html">GetBotFriendshipStatusRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetBotFriendshipStatusRequest/Response.html">– Response</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK21GetUserProfileRequestV">GetUserProfileRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/GetVerifyTokenRequest.html">GetVerifyTokenRequest</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/HexColor.html">HexColor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT.html">JWT</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/JWT/Payload.html">– Payload</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LineSDKNotificationKey.html">LineSDKNotificationKey</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginManagerOptions.html">LoginManagerOptions</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginPermission.html">LoginPermission</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/LoginResult.html">LoginResult</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs.html#/s:7LineSDK4UnitV">Unit</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/UserProfile.html">UserProfile</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Typealiases.html">Type Aliases</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Typealiases.html#/s:7LineSDK10Parametersa">Parameters</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <article class="main-content">
+
+        <section class="section">
+          <div class="section-content">
+            <h1>API</h1>
+              <div class="declaration">
+                <div class="language">
+                  <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">API</span></code></pre>
+
+                </div>
+              </div>
+            <p>A utility type for calling APIs on the LINE Platform.</p>
+
+<p>For most API calls, using the methods in the <code>API</code> is equivalent to using and sending an
+underlying <code><a href="../Protocols/Request.html">Request</a></code> object with a <code><a href="../Classes/Session.html">Session</a></code> object. However, some methods in <code>API</code> provide
+additional useful features such as working with the keychain and redirecting the final result 
+in a more reasonable way.</p>
+
+<p>Using methods in <code>API</code> to interact with the LINE Platform is highly recommended unless you are familiar
+with and want to extend the LINE SDK to send unimplemented API requests to the LINE Platform.</p>
+
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-content">
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO10getProfile13callbackQueue17completionHandleryAA08CallbackG0O_ys6ResultOyAA04UserE0VAA0A8SDKErrorOGYbctFZ"></a>
+                    <a name="//apple_ref/swift/Method/getProfile(callbackQueue:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO10getProfile13callbackQueue17completionHandleryAA08CallbackG0O_ys6ResultOyAA04UserE0VAA0A8SDKErrorOGYbctFZ">getProfile(callbackQueue:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Gets the user&rsquo;s profile.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    The <code>.profile</code> permission is required to make this API work.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">getProfile</span><span class="p">(</span>
+    <span class="n">callbackQueue</span> <span class="nv">queue</span><span class="p">:</span> <span class="kt"><a href="../Enums/CallbackQueue.html">CallbackQueue</a></span> <span class="o">=</span> <span class="o">.</span><span class="n">currentMainOrAsync</span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/UserProfile.html">UserProfile</a></span><span class="p">,</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span>
+<span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>queue</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The callback queue that is used for <code>completion</code>. The default value is
+   <code>.currentMainOrAsync</code>. For more information, see <code><a href="../Enums/CallbackQueue.html">CallbackQueue</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the user&rsquo;s profile is returned.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO10getProfileAA04UserE0VyYaKFZ"></a>
+                    <a name="//apple_ref/swift/Method/getProfile()" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO10getProfileAA04UserE0VyYaKFZ">getProfile()</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Gets the user&rsquo;s profile.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    The <code>.profile</code> permission is required to make this API work.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">getProfile</span><span class="p">()</span> <span class="k">async</span> <span class="k">throws</span> <span class="o">-&gt;</span> <span class="kt"><a href="../Structs/UserProfile.html">UserProfile</a></span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p>The user&rsquo;s profile.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO22getBotFriendshipStatus13callbackQueue17completionHandleryAA08CallbackI0O_ys6ResultOyAA03GetefG7RequestV8ResponseVAA0A8SDKErrorOGYbctFZ"></a>
+                    <a name="//apple_ref/swift/Method/getBotFriendshipStatus(callbackQueue:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO22getBotFriendshipStatus13callbackQueue17completionHandleryAA08CallbackI0O_ys6ResultOyAA03GetefG7RequestV8ResponseVAA0A8SDKErrorOGYbctFZ">getBotFriendshipStatus(callbackQueue:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Gets the friendship status of the user and the LINE Official Account linked to your LINE Login channel.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    The <code>.profile</code> permission is required to make this API work.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">getBotFriendshipStatus</span><span class="p">(</span>
+    <span class="n">callbackQueue</span> <span class="nv">queue</span><span class="p">:</span> <span class="kt"><a href="../Enums/CallbackQueue.html">CallbackQueue</a></span> <span class="o">=</span> <span class="o">.</span><span class="n">currentMainOrAsync</span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/GetBotFriendshipStatusRequest.html">GetBotFriendshipStatusRequest</a></span><span class="o">.</span><span class="kt">Response</span><span class="p">,</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span>
+<span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>queue</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The callback queue that is used for <code>completion</code>. The default value is
+   <code>.currentMainOrAsync</code>. For more information, see <code><a href="../Enums/CallbackQueue.html">CallbackQueue</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the friendship status is returned.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO22getBotFriendshipStatusAA03GetefG7RequestV8ResponseVyYaKFZ"></a>
+                    <a name="//apple_ref/swift/Method/getBotFriendshipStatus()" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO22getBotFriendshipStatusAA03GetefG7RequestV8ResponseVyYaKFZ">getBotFriendshipStatus()</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Gets the friendship status of the user and the LINE Official Account linked to your LINE Login channel.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    The <code>.profile</code> permission is required to make this API work.
+
+</div>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">getBotFriendshipStatus</span><span class="p">()</span> <span class="k">async</span> <span class="k">throws</span> <span class="o">-&gt;</span> <span class="kt"><a href="../Structs/GetBotFriendshipStatusRequest.html">GetBotFriendshipStatusRequest</a></span><span class="o">.</span><span class="kt">Response</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Return Value</h4>
+                        <p>The friendship status.</p>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <div class="task-name-container">
+                <a name="/Auth%20API"></a>
+                <a name="//apple_ref/swift/Section/Auth API" class="dashAnchor"></a>
+                <a href="#/Auth%20API">
+                  <h3 class="section-name">Auth API</h3>
+                </a>
+              </div>
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO4AuthO"></a>
+                    <a name="//apple_ref/swift/Enum/Auth" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO4AuthO">Auth</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Authentication-related APIs. Unlike other public APIs, methods in this type don&rsquo;t refresh 
+the access token automatically. Don&rsquo;t use these methods as a means of refreshing current 
+access tokens.</p>
+
+                        <a href="../Enums/API/Auth.html" class="slightly-smaller">See more</a>
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">public</span> <span class="kd">enum</span> <span class="kt">Auth</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO18refreshAccessToken13callbackQueue17completionHandleryAA08CallbackH0O_ys6ResultOyAA0eF0VAA0A8SDKErrorOGYbctFZ"></a>
+                    <a name="//apple_ref/swift/Method/refreshAccessToken(callbackQueue:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO18refreshAccessToken13callbackQueue17completionHandleryAA08CallbackH0O_ys6ResultOyAA0eF0VAA0A8SDKErrorOGYbctFZ">refreshAccessToken(callbackQueue:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <div class="aside aside-warning">
+    <p class="aside-title">Warning</p>
+    Deprecated. Use <code><a href="../Enums/API/Auth.html#/s:7LineSDK3APIO4AuthO18refreshAccessToken13callbackQueue17completionHandleryAA08CallbackI0O_ys6ResultOyAA0fG0VAA0A8SDKErrorOGYbctFZ">API.Auth.refreshAccessToken(callbackQueue:completionHandler:)</a></code>.
+
+</div>
+
+<p>Refreshes the access token with <code>refreshToken</code>.</p>
+
+<p>If the token refresh process finishes successfully, the refreshed access token will be
+automatically stored in the keychain for later use (if the keychain is temporarily unavailable,
+the token is kept in memory and stored later) and you will get a
+<code>.LineSDKAccessTokenDidUpdate</code> notification. Normally, you do not need to refresh the access token
+manually because any API call will attempt to refresh the access token if necessary.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@available</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">deprecated</span><span class="p">,</span> <span class="nv">renamed</span><span class="p">:</span> <span class="s">"Auth.refreshAccessToken"</span><span class="p">,</span> <span class="nv">message</span><span class="p">:</span> <span class="s">"Auth-related APIs don't refresh access token automatically.</span><span class="se">\n</span><span class="s">Make sure you don't need token refreshing as a side effect, then use methods from `API.Auth` instead."</span><span class="p">)</span>
+<span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">refreshAccessToken</span><span class="p">(</span>
+    <span class="n">callbackQueue</span> <span class="nv">queue</span><span class="p">:</span> <span class="kt"><a href="../Enums/CallbackQueue.html">CallbackQueue</a></span> <span class="o">=</span> <span class="o">.</span><span class="n">currentMainOrAsync</span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/AccessToken.html">AccessToken</a></span><span class="p">,</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>queue</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The callback queue that is used for <code>completion</code>. The default value is
+   <code>.currentMainOrAsync</code>. For more information, see <code><a href="../Enums/CallbackQueue.html">CallbackQueue</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the access token is refreshed.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO17revokeAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ"></a>
+                    <a name="//apple_ref/swift/Method/revokeAccessToken(_:callbackQueue:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO17revokeAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ">revokeAccessToken(_:callbackQueue:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <div class="aside aside-warning">
+    <p class="aside-title">Warning</p>
+    Deprecated. Use <code><a href="../Enums/API/Auth.html#/s:7LineSDK3APIO4AuthO17revokeAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackI0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ">API.Auth.revokeAccessToken(_:callbackQueue:completionHandler:)</a></code>.
+
+</div>
+
+<p>Revokes the access token.</p>
+
+<p>The revoked token will be automatically removed from the keychain. If <code>token</code> has a <code>nil</code> value
+and the current access token does not exist, <code>completion</code> will be called with <code>.success</code>. The
+same applies when <code>token</code> has an invalid access token.</p>
+
+<p>After the access token is revoked, you cannot use it again to access the LINE Platform. You
+need to have the user authorize your app again to issue a new access token before accessing the
+LINE Platform.</p>
+
+<p>The <code>LineSDKAccessTokenDidRemove</code> notification is sent when the access token is removed from the device.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@available</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">deprecated</span><span class="p">,</span> <span class="nv">renamed</span><span class="p">:</span> <span class="s">"Auth.revokeAccessToken"</span><span class="p">,</span> <span class="nv">message</span><span class="p">:</span> <span class="s">"Auth-related APIs don't refresh access tokens automatically.</span><span class="se">\n</span><span class="s">Make sure you don't need token refreshing as a side effect, then use methods from `API.Auth` instead."</span><span class="p">)</span>
+<span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">revokeAccessToken</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">token</span><span class="p">:</span> <span class="kt">String</span><span class="p">?</span> <span class="o">=</span> <span class="kc">nil</span><span class="p">,</span>
+    <span class="n">callbackQueue</span> <span class="nv">queue</span><span class="p">:</span> <span class="kt"><a href="../Enums/CallbackQueue.html">CallbackQueue</a></span> <span class="o">=</span> <span class="o">.</span><span class="n">currentMainOrAsync</span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="p">(),</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>token</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The access token to be revoked. Optional. If not specified, the current access token will
+   be revoked.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>queue</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The callback queue that is used for <code>completion</code>. The default value is
+   <code>.currentMainOrAsync</code>. For more information, see <code><a href="../Enums/CallbackQueue.html">CallbackQueue</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the access token is revoked.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO18revokeRefreshToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ"></a>
+                    <a name="//apple_ref/swift/Method/revokeRefreshToken(_:callbackQueue:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO18revokeRefreshToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ">revokeRefreshToken(_:callbackQueue:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <div class="aside aside-warning">
+    <p class="aside-title">Warning</p>
+    Deprecated. Use <code><a href="../Enums/API/Auth.html#/s:7LineSDK3APIO4AuthO18revokeRefreshToken_13callbackQueue17completionHandlerySSSg_AA08CallbackI0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ">API.Auth.revokeRefreshToken(_:callbackQueue:completionHandler:)</a></code>.
+
+</div>
+
+<p>Revokes the refresh token and all its corresponding access tokens.</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    <p>Do not pass an access token to the <code>refreshToken</code> parameter. To revoke an access token, use
+<code><a href="../Enums/API.html#/s:7LineSDK3APIO17revokeAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyytAA0A8SDKErrorOGYbctFZ">revokeAccessToken(_:callbackQueue:completionHandler:)</a></code> instead.</p>
+
+</div>
+
+<p>The revoked token will be automatically removed from the keychain. If <code>refreshToken</code> has a <code>nil</code> value
+and the current refresh token does not exist, <code>completion</code> will be called with <code>.success</code>. The
+same applies when <code>refreshToken</code> has an invalid refresh token.</p>
+
+<p>This API will revoke the given refresh token and all its corresponding access tokens. Once these tokens are
+revoked, you can neither call an API protected by an access token or refresh the access token with the refresh
+token. To access the resource owner&rsquo;s content, you need to ask your users to authorize your app again.</p>
+
+<p>The <code>LineSDKAccessTokenDidRemove</code> notification will be sent when the access token is removed from the device.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@available</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">deprecated</span><span class="p">,</span> <span class="nv">renamed</span><span class="p">:</span> <span class="s">"Auth.revokeRefreshToken"</span><span class="p">,</span> <span class="nv">message</span><span class="p">:</span> <span class="s">"Auth-related APIs don't refresh access tokens automatically.</span><span class="se">\n</span><span class="s">Make sure you don't need token refreshing as a side effect, then use methods from `API.Auth` instead."</span><span class="p">)</span>
+<span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">revokeRefreshToken</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">refreshToken</span><span class="p">:</span> <span class="kt">String</span><span class="p">?</span> <span class="o">=</span> <span class="kc">nil</span><span class="p">,</span>
+    <span class="n">callbackQueue</span> <span class="nv">queue</span><span class="p">:</span> <span class="kt"><a href="../Enums/CallbackQueue.html">CallbackQueue</a></span> <span class="o">=</span> <span class="o">.</span><span class="n">currentMainOrAsync</span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="p">(),</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>refreshToken</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The refresh token to be revoked. Optional. If not specified, the current refresh token will
+   be revoked.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>queue</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The callback queue that is used for <code>completion</code>. The default value is
+   <code>.currentMainOrAsync</code>. For more information, see <code><a href="../Enums/CallbackQueue.html">CallbackQueue</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the access token is revoked.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:7LineSDK3APIO17verifyAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyAA0ef6VerifyL0VAA0A8SDKErrorOGYbctFZ"></a>
+                    <a name="//apple_ref/swift/Method/verifyAccessToken(_:callbackQueue:completionHandler:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:7LineSDK3APIO17verifyAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackH0Oys6ResultOyAA0ef6VerifyL0VAA0A8SDKErrorOGYbctFZ">verifyAccessToken(_:callbackQueue:completionHandler:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <div class="aside aside-warning">
+    <p class="aside-title">Warning</p>
+    Deprecated. Use <code><a href="../Enums/API/Auth.html#/s:7LineSDK3APIO4AuthO17verifyAccessToken_13callbackQueue17completionHandlerySSSg_AA08CallbackI0Oys6ResultOyAA0fg6VerifyM0VAA0A8SDKErrorOGYbctFZ">API.Auth.verifyAccessToken(_:callbackQueue:completionHandler:)</a></code>.
+
+</div>
+
+<p>Verifies the access token.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@available</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">deprecated</span><span class="p">,</span> <span class="nv">renamed</span><span class="p">:</span> <span class="s">"Auth.verifyAccessToken"</span><span class="p">,</span> <span class="nv">message</span><span class="p">:</span> <span class="s">"Auth-related APIs don't refresh access tokens automatically.</span><span class="se">\n</span><span class="s">Make sure you don't need token refreshing as a side effect, then use methods from `API.Auth` instead."</span><span class="p">)</span>
+<span class="kd">public</span> <span class="kd">static</span> <span class="kd">func</span> <span class="nf">verifyAccessToken</span><span class="p">(</span>
+    <span class="n">_</span> <span class="nv">token</span><span class="p">:</span> <span class="kt">String</span><span class="p">?</span> <span class="o">=</span> <span class="kc">nil</span><span class="p">,</span>
+    <span class="n">callbackQueue</span> <span class="nv">queue</span><span class="p">:</span> <span class="kt"><a href="../Enums/CallbackQueue.html">CallbackQueue</a></span> <span class="o">=</span> <span class="o">.</span><span class="n">currentMainOrAsync</span><span class="p">,</span>
+    <span class="n">completionHandler</span> <span class="nv">completion</span><span class="p">:</span> <span class="kd">@escaping</span> <span class="kd">@Sendable</span> <span class="p">(</span><span class="kt">Result</span><span class="o">&lt;</span><span class="kt"><a href="../Structs/AccessTokenVerifyResult.html">AccessTokenVerifyResult</a></span><span class="p">,</span> <span class="kt"><a href="../Enums/LineSDKError.html">LineSDKError</a></span><span class="o">&gt;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kt">Void</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>token</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The access token to be verified. Optional. If not specified, the current access token
+   will be verified.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>queue</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The callback queue that is used for <code>completion</code>. The default value is
+   <code>.currentMainOrAsync</code>. For more information, see <code><a href="../Enums/CallbackQueue.html">CallbackQueue</a></code>.</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>completion</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>The completion closure to be invoked when the access token is verified.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+    <section class="footer">
+      <p>© 2026 <a class="link" href="https://line.me" target="_blank" rel="external noopener">LY Corporation.</a> All rights reserved.</p>
+    </section>
+  </body>
+</div>
+</html>

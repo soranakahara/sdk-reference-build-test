@@ -1,0 +1,103 @@
+{
+  "warnings": [
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/General/LineSDKError.swift",
+      "line": 429,
+      "symbol": "LineSDKError.RequestErrorReason.ParameterItem",
+      "symbol_kind": "source.lang.swift.decl.struct",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/LineSDKUI/Base/StyleNavigationController.swift",
+      "line": 24,
+      "symbol": "StyleNavigationController",
+      "symbol_kind": "source.lang.swift.decl.class",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/LineSDKUI/LoginButton.swift",
+      "line": 215,
+      "symbol": "LoginButton.layoutSubviews()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/LineSDKUI/OpenChatUI/View/CountLimitedTextView.swift",
+      "line": 229,
+      "symbol": "CountLimitedTextView",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/LineSDKUI/OpenChatUI/ViewControllers/OpenChatCreatingNavigationController.swift",
+      "line": 24,
+      "symbol": "OpenChatCreatingNavigationController",
+      "symbol_kind": "source.lang.swift.decl.class",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/LineSDKUI/OpenChatUI/ViewControllers/OpenChatUserProfileViewController.swift",
+      "line": 217,
+      "symbol": "OpenChatUserProfileViewController",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Login/LoginManagerParameters.swift",
+      "line": 63,
+      "symbol": "LoginManager.Parameters.allowRecreatingLoginProcess",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Login/LoginManagerParameters.swift",
+      "line": 99,
+      "symbol": "LoginManager.WebAuthenticationMethod.email",
+      "symbol_kind": "source.lang.swift.decl.enumelement",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Login/LoginManagerParameters.swift",
+      "line": 100,
+      "symbol": "LoginManager.WebAuthenticationMethod.qrCode",
+      "symbol_kind": "source.lang.swift.decl.enumelement",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Login/LoginProcess.swift",
+      "line": 468,
+      "symbol": "WebLoginFlow",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Login/Model/AccessTokenStore.swift",
+      "line": 164,
+      "symbol": "AccessTokenStore.current",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Networking/Client/Session.swift",
+      "line": 330,
+      "symbol": "SessionDelegate",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Networking/Images/ImageManager.swift",
+      "line": 41,
+      "symbol": "SendableCache",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK/LineSDK/Utils/String.swift",
+      "line": 48,
+      "symbol": "EntityID",
+      "symbol_kind": "source.lang.swift.decl.typealias",
+      "warning": "undocumented"
+    }
+  ],
+  "source_directory": "/Users/runner/work/sdk-reference-build-test/sdk-reference-build-test/sdk/swift/LineSDK"
+}
