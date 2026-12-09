@@ -128,7 +128,7 @@ jobs:
             remote_status=$?
             [[ "$remote_status" == 2 ]] || exit "$remote_status"
           fi
-          git -C "$publication" rm -r --quiet --ignore-unmatch -- swift android unity build-info.json
+          git -C "$publication" rm -r --quiet --ignore-unmatch -- swift android unity
           cp -R "$snapshot/swift" "$snapshot/android" "$snapshot/unity" "$publication/"
           git -C "$publication" add -- swift android unity
           if ! git -C "$publication" diff --cached --quiet; then
